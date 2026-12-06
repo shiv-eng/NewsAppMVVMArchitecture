@@ -1,5 +1,10 @@
+# News App
 
-  ## Major Highlights
+[![Android CI](https://github.com/shiv-eng/NewsAppMVVMArchitecture/actions/workflows/android.yml/badge.svg)](https://github.com/shiv-eng/NewsAppMVVMArchitecture/actions/workflows/android.yml)
+
+An offline-first Android news app built with Jetpack Compose and MVVM.
+
+## Major Highlights
 
 - **Jetpack Compose** for modern UI
 - **Offline caching** with a **single source of truth**
